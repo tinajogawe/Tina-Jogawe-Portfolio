@@ -1,0 +1,1739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>PORTFOLIO — Tina Jogawe</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@200;300;400;500;600;700&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="js">
+
+<!-- PORTFOLIO PRELOADER -->
+<div id="portfolio-loader" class="portfolio-loader" aria-label="Loading portfolio" role="status">
+  <div class="portfolio-loader-inner">
+    <div class="portfolio-loader-name">Tina Jogawe</div>
+    <div class="portfolio-loader-track" aria-hidden="true"><div class="portfolio-loader-bar"></div></div>
+    <div class="portfolio-loader-percent" aria-live="polite">0%</div>
+  </div>
+</div>
+
+<canvas id="c-trail"></canvas>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div><div id="c-label" aria-hidden="true">SCAN</div>
+<div id="c-label"></div>
+
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="icon-email" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></symbol>
+  <symbol id="icon-github" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></symbol>
+  <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></symbol>
+  <symbol id="icon-instagram" viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></symbol>
+</svg>
+
+<nav>
+  <a href="#" class="nav-logo"><span>FABLAB</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#modules">Modules</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Contact Me</a>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-atmosphere" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-globe-stage" aria-hidden="true">
+    <div class="globe-halo"></div>
+    <div class="globe-orbit orbit-one"></div>
+    <div class="globe-orbit orbit-two"></div>
+    <div class="globe-orbit orbit-three"></div>
+    <div class="globe-sphere">
+      <video id="bg-video" autoplay muted loop playsinline>
+        <source src="https://videos.pexels.com/video-files/3129957/3129957-uhd_2560_1440_25fps.mp4" type="video/mp4">
+      </video>
+      <div class="globe-shine"></div>
+      <div class="globe-fallback" aria-hidden="true"></div>
+    </div>
+    <div class="globe-node node-a"></div><div class="globe-node node-b"></div><div class="globe-node node-c"></div>
+    <div class="globe-caption"><span class="live-dot"></span> DIGITAL FABLAB · 2026</div>
+  </div>
+  <canvas id="eerie-canvas"></canvas>
+  <div class="hero-overlay"></div>
+  <div class="hero-grain"></div>
+  <div class="hero-content">
+    <div class="hero-kicker"><span>01</span> / DIGITAL PORTFOLIO</div>
+    <div class="hero-tag">CSE Student · Portfolio 2026</div>
+    <div class="hero-name">
+      <div class="outline">TINA</div>
+      <div class="filled">JOGAWE</div>
+    </div>
+    <div class="hero-sub">Developer &amp; Creative Thinker</div>
+    <p class="hero-bio">Passionate about crafting elegant digital experiences. CSE student at SSGMCE Shegaon, weaving code, curiosity, and creativity into every project.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View Work</a>
+      <a href="#contact" class="btn-ghost">Let's Connect</a>
+    </div>
+  </div>
+  <div class="hero-scroll"><div class="scroll-line"></div><span class="scroll-text">Scroll</span></div>
+</section>
+
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>Computer Science Engineering</span><span class="sep"> · </span><span>Web Development</span><span class="sep"> · </span><span>HTML · CSS · JavaScript</span><span class="sep"> · </span><span>5 Languages</span><span class="sep"> · </span><span>SSGMCE Shegaon</span><span class="sep"> · </span><span>Creative Developer</span><span class="sep"> · </span>
+    <span>Computer Science Engineering</span><span class="sep"> · </span><span>Web Development</span><span class="sep"> · </span><span>HTML · CSS · JavaScript</span><span class="sep"> · </span><span>5 Languages</span><span class="sep"> · </span><span>SSGMCE Shegaon</span><span class="sep"> · </span><span>Creative Developer</span><span class="sep"> · </span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="section-label">About</div>
+  <div class="about-layout">
+    <div class="about-left reveal">
+      <div class="section-title">About <span class="outline">Me.</span></div>
+      <blockquote class="about-quote">"Curiosity is my compass, code is my craft."</blockquote>
+      <p class="about-text">I'm a Computer Science Engineering student at Shri Sant Gajanan Maharaj College of Engineering, Shegaon. I love building modern, purposeful web applications that blend clean architecture with thoughtful design. Beyond the screen, I'm captivated by languages — I speak English, Marathi, Hindi, along with basic French and Spanish — which fuels my love for connecting with the world in new ways.</p>
+      <div class="about-details">
+        <div class="detail-item"><div class="detail-label">Full Name</div><div class="detail-value">Tina Jogawe</div></div>
+        <div class="detail-item"><div class="detail-label">Email</div><div class="detail-value">tinajogawe53@gmail.com</div></div>
+        <div class="detail-item"><div class="detail-label">Branch</div><div class="detail-value">B.E. Computer Science Engineering</div></div>
+        <div class="detail-item"><div class="detail-label">College</div><div class="detail-value">SSGMCE, Shegaon</div></div>
+        <div class="detail-item"><div class="detail-label">Languages Known</div><div class="detail-value">English, Marathi, Hindi, French, Spanish</div></div>
+        <div class="detail-item"><div class="detail-label">Location</div><div class="detail-value">Shegaon, Maharashtra, India</div></div>
+      </div>
+    </div>
+    <div class="about-right reveal">
+      <div class="stat-blocks">
+        <div class="stat-block"><div class="stat-num">2</div><div class="stat-desc">Projects Built</div></div>
+        <div class="stat-block"><div class="stat-num">5</div><div class="stat-desc">Languages Spoken</div></div>
+        <div class="stat-block"><div class="stat-num">∞</div><div class="stat-desc">Curiosity Level</div></div>
+      </div>
+      <div class="about-philosophy"><p class="philosophy-text">The best interfaces feel inevitable in hindsight — every pixel, every interaction, every line of code quietly serving the human on the other side of the screen.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="edu-section">
+  <div class="section-label reveal">Education</div>
+  <div class="section-title reveal">Academic <span class="outline">Journey</span></div>
+  <p class="section-desc reveal">A foundation built on curiosity and commitment to learning.</p>
+  <div class="edu-timeline reveal">
+    <div class="edu-entry">
+      <div class="edu-dot-col"><div class="edu-dot"></div></div>
+      <div class="edu-card-new">
+        <div class="edu-entry-label">2025 — Present &nbsp;·&nbsp; B.E. / CSE</div>
+        <div class="edu-entry-title">B.E. Computer Science &amp; Engineering</div>
+        <div class="edu-entry-school">Shri Sant Gajanan Maharaj College of Engineering, Shegaon</div>
+        <div class="edu-badges">
+          <span class="edu-badge-new edu-badge-score">1st Year SGPA — 8.68</span>
+          <span class="edu-badge-new">Currently Pursuing</span>
+        </div>
+      </div>
+    </div>
+    <div class="edu-entry">
+      <div class="edu-dot-col"><div class="edu-dot"></div></div>
+      <div class="edu-card-new">
+        <div class="edu-entry-label">2024 — 2025 &nbsp;·&nbsp; XII · HSC</div>
+        <div class="edu-entry-title">Higher Secondary Certificate</div>
+        <div class="edu-entry-school">HSC Board, Maharashtra</div>
+        <div class="edu-badges">
+          <span class="edu-badge-new edu-badge-score">67.17%</span>
+          <span class="edu-badge-new edu-badge-score">MHTCET — 94.715 Percentile</span>
+          <span class="edu-badge-new">12th Science</span>
+        </div>
+      </div>
+    </div>
+    <div class="edu-entry">
+      <div class="edu-dot-col"><div class="edu-dot"></div></div>
+      <div class="edu-card-new">
+        <div class="edu-entry-label">2022 — 2023 &nbsp;·&nbsp; X · SSC</div>
+        <div class="edu-entry-title">Secondary School Certificate</div>
+        <div class="edu-entry-school">SSC Board, Maharashtra</div>
+        <div class="edu-badges">
+          <span class="edu-badge-new edu-badge-score">86.67%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="resume" class="resume-section">
+  <div class="section-label reveal">Resume</div>
+  <div class="section-title reveal">My <span class="outline">Resume</span></div>
+  <p class="section-desc reveal">A snapshot of my academic achievements, skills, and experience.</p>
+  <div class="resume-showcase">
+    <div class="resume-card-visual reveal">
+      <div>
+        <div class="rcv-name">TINA JOGAWE</div>
+        <div class="rcv-title">Developer &amp; Creative Thinker</div>
+        <div class="rcv-contact">
+          <div class="rcv-contact-item"><span><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></span>tinajogawe53@gmail.com</div>
+          <div class="rcv-contact-item"><span><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></span>Shegaon, Maharashtra, India</div>
+          <div class="rcv-contact-item"><span><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg></span>github.com/tinajogawe</div>
+        </div>
+      </div>
+      <div class="rcv-divider"></div>
+      <div>
+        <div class="rcv-section-head">Education</div>
+        <div class="rcv-edu-row"><div class="rcv-edu-title">B.E. CSE — SSGMCE Shegaon</div><div class="rcv-edu-sub">2025–Present &nbsp;·&nbsp; 1st Year SGPA: 8.68</div></div>
+        <div class="rcv-edu-row"><div class="rcv-edu-title">HSC — Maharashtra Board</div><div class="rcv-edu-sub">2025 &nbsp;·&nbsp; 67.17% &nbsp;·&nbsp; MHTCET: 94.715 Percentile</div></div>
+        <div class="rcv-edu-row"><div class="rcv-edu-title">SSC — Maharashtra Board</div><div class="rcv-edu-sub">2023 &nbsp;·&nbsp; 86.67%</div></div>
+      </div>
+      <div class="rcv-divider"></div>
+      <div>
+        <div class="rcv-section-head">Skills</div>
+        <div class="rcv-skill-chips">
+          <span class="rcv-chip">HTML</span><span class="rcv-chip">CSS</span><span class="rcv-chip">Java</span><span class="rcv-chip">C</span>
+        </div>
+      </div>
+    </div>
+    <div class="resume-right-col reveal">
+      <div class="resume-dl-hero">
+        <div class="resume-dl-big">
+          <div class="dl-line1">DOWNLOAD</div>
+          <div class="dl-line2">MY</div>
+          <div class="dl-line3">RESUME.</div>
+        </div>
+        <p class="resume-dl-sub">Get a full overview of my education, skills, projects, and experience in one polished document.</p>
+        <a href="Tina-Jogawe-Resume.pdf" download="Tina-Jogawe-Resume.pdf" class="resume-dl-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+          Download Resume
+        </a>
+        <div class="resume-dl-meta">PDF · Updated Resume</div>
+      </div>
+      <div class="resume-stats-row">
+        <div class="resume-stat"><div class="resume-stat-num">8.68</div><div class="resume-stat-label">1st yr SGPA</div></div>
+        <div class="resume-stat"><div class="resume-stat-num">94.7</div><div class="resume-stat-label">MHTCET %ile</div></div>
+        <div class="resume-stat"><div class="resume-stat-num">5</div><div class="resume-stat-label">FabLab Modules</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" style="background:var(--darker)">
+  <div class="section-label reveal">Skills</div>
+  <div class="section-title reveal">My <span class="outline">Toolkit</span></div>
+  <p class="section-desc reveal">A growing arsenal of technical skills and a multilingual edge.</p>
+  <div class="skills-layout">
+    <div class="reveal">
+      <div class="skills-col-title">Technical Skills <small>— Proficiency</small></div>
+      <div class="skill-bar-wrap s1"><div class="skill-bar-header"><span class="skill-bar-name">HTML</span><span class="skill-bar-pct">65%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" style="width:65%"></div></div></div>
+      <div class="skill-bar-wrap s2"><div class="skill-bar-header"><span class="skill-bar-name">CSS</span><span class="skill-bar-pct">60%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" style="width:60%;animation-delay:.1s"></div></div></div>
+      <div class="skill-bar-wrap s3"><div class="skill-bar-header"><span class="skill-bar-name">Java</span><span class="skill-bar-pct">50%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" style="width:50%;animation-delay:.2s"></div></div></div>
+      <div class="skill-bar-wrap s4"><div class="skill-bar-header"><span class="skill-bar-name">C Programming</span><span class="skill-bar-pct">55%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" style="width:55%;animation-delay:.3s"></div></div></div>
+      
+    </div>
+    <div class="reveal">
+      <div class="skills-col-title">Language Proficiency <small>— Multilingual</small></div>
+      <div class="lang-grid">
+        <div class="lang-card"><div class="lang-code">GB</div><div class="lang-name">English</div><div class="lang-level">Professional</div></div>
+        <div class="lang-card"><div class="lang-code">IN</div><div class="lang-name">Marathi</div><div class="lang-level">Native</div></div>
+        <div class="lang-card"><div class="lang-code">IN</div><div class="lang-name">Hindi</div><div class="lang-level">Fluent</div></div>
+        <div class="lang-card"><div class="lang-code">FR</div><div class="lang-name">French</div><div class="lang-level">Basic Proficiency</div></div>
+        <div class="lang-card"><div class="lang-code">ES</div><div class="lang-name">Spanish</div><div class="lang-level">Basic Proficiency</div></div>
+      </div>
+      <div style="margin-top:3rem">
+        <div class="skills-col-title">Soft Skills <small>— Personal Strengths</small></div>
+        <div class="tag-grid"><span class="tag">Problem Solving</span><span class="tag">Team Collaboration</span><span class="tag">Communication</span><span class="tag">Adaptability</span><span class="tag">Time Management</span><span class="tag">Attention to Detail</span><span class="tag">Creativity</span><span class="tag">Quick Learner</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="modules" class="modules-section">
+  <div class="section-label reveal">Modules</div>
+  <div class="section-title reveal">FabLab <span class="outline">Modules</span></div>
+  <p class="section-desc reveal">Five hands-on digital and engineering modules explored through the FabLab programme at SSGMCE.</p>
+  <div class="modules-grid reveal">
+
+    <div class="module-card" id="java-module-card" role="button" tabindex="0" aria-label="Open Java Programming module" onclick="openJavaModule()">
+      <div class="module-icon-wrap">
+        <div class="module-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16H7z"/><path d="M10 8h4M10 12h4M10 16h2"/><path d="M5 6h2M17 6h2M5 18h2M17 18h2"/></svg></div>
+        <div class="module-icon-grid"></div>
+        <div class="module-badge">Module 06</div>
+      </div>
+      <div class="module-body"><div class="module-name">Java Programming</div><div class="module-desc">Core Java · OOP · Data Structures — from setting up the JDK to building structured, object-oriented applications.</div></div>
+    </div>
+
+    <div class="module-card">
+      <div class="module-icon-wrap">
+        <div class="module-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="7" r="2"/><circle cx="19" cy="17" r="2"/><path d="M7 12h7M16.5 8.5l-4 2.5M12.5 13l4 2.5"/></svg></div>
+        <div class="module-icon-grid"></div>
+        <div class="module-badge">Module 02</div>
+      </div>
+      <div class="module-body"><div class="module-name">Computer Networking</div><div class="module-desc">Understanding network architecture, protocols, addressing, routing, and the systems behind digital communication.</div></div>
+    </div>
+
+    <div class="module-card">
+      <div class="module-icon-wrap">
+        <div class="module-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M4 9v6M20 9v6M9 4h6M9 20h6M9 7V4M15 17v3M7 9H4M17 15h3"/></svg></div>
+        <div class="module-icon-grid"></div>
+        <div class="module-badge">Module 03</div>
+      </div>
+      <div class="module-body"><div class="module-name">IoT &amp; Embedded Systems</div><div class="module-desc">Connecting sensors, microcontrollers, and devices through embedded programming and real-world automation.</div></div>
+    </div>
+
+    <div class="module-card">
+      <div class="module-icon-wrap">
+        <div class="module-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M9 15c.8-1.8 1.8-2.7 3-2.7s2.2.9 3 2.7M9.5 9.5h.01M14.5 9.5h.01M12 5V2M5 12H2M22 12h-3"/></svg></div>
+        <div class="module-icon-grid"></div>
+        <div class="module-badge">Module 04</div>
+      </div>
+      <div class="module-body"><div class="module-name">AI &amp; ML</div><div class="module-desc">Exploring artificial intelligence and machine learning fundamentals, models, data, and practical applications.</div></div>
+    </div>
+
+    <div class="module-card">
+      <div class="module-icon-wrap">
+        <div class="module-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="1"/><path d="M8 2v3M12 2v3M16 2v3M8 19v3M12 19v3M16 19v3M2 8h3M2 12h3M2 16h3M19 8h3M19 12h3M19 16h3"/><path d="M9 9h6v6H9zM11 11h2v2h-2z"/></svg></div>
+        <div class="module-icon-grid"></div>
+        <div class="module-badge">Module 05</div>
+      </div>
+      <div class="module-body"><div class="module-name">PCB Designing</div><div class="module-desc">Designing printed circuit boards by working with electronic layouts, traces, components, and circuit connections.</div></div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section id="contact" class="contact-section">
+  <div class="section-label reveal">Contact</div>
+  <div class="contact-layout">
+    <div class="contact-info reveal">
+      <div class="contact-big">Let's<br><span class="outline">Build</span><br><span class="blue">Together.</span></div>
+      <p class="contact-sub">Whether it's a collaboration, internship opportunity, or just a friendly hello — my inbox is always open.</p>
+      <div class="contact-links">
+        <a href="mailto:tinajogawe53@gmail.com" class="contact-link-item li1">
+          <div class="link-icon"><svg viewBox="0 0 24 24"><use href="#icon-email"/></svg></div>
+          <div class="link-meta"><div class="link-type">Email</div><div class="link-val">tinajogawe53@gmail.com</div></div>
+          <span class="link-arrow">→</span>
+        </a>
+        <a href="https://github.com/tinajogawe" target="_blank" class="contact-link-item li2">
+          <div class="link-icon"><svg viewBox="0 0 24 24"><use href="#icon-github"/></svg></div>
+          <div class="link-meta"><div class="link-type">GitHub</div><div class="link-val">github.com/tinajogawe</div></div>
+          <span class="link-arrow">→</span>
+        </a>
+        <a href="https://www.linkedin.com/in/tina-jogawe-a1b759385" target="_blank" class="contact-link-item li3">
+          <div class="link-icon"><svg viewBox="0 0 24 24"><use href="#icon-linkedin"/></svg></div>
+          <div class="link-meta"><div class="link-type">LinkedIn</div><div class="link-val">tina-jogawe-a1b759385</div></div>
+          <span class="link-arrow">→</span>
+        </a>
+        <a href="https://www.instagram.com/_cooked_fr_" target="_blank" class="contact-link-item li4">
+          <div class="link-icon"><svg viewBox="0 0 24 24"><use href="#icon-instagram"/></svg></div>
+          <div class="link-meta"><div class="link-type">Instagram</div><div class="link-val">@_cooked_fr_</div></div>
+          <span class="link-arrow">→</span>
+        </a>
+      </div>
+    </div>
+    <div class="reveal">
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-group"><label class="form-label">Your Name</label><input type="text" class="form-input" placeholder="What's your name?" required/></div>
+        <div class="form-group"><label class="form-label">Email Address</label><input type="email" class="form-input" placeholder="your@email.com" required/></div>
+        <div class="form-group"><label class="form-label">Subject</label><input type="text" class="form-input" placeholder="What's this about?"/></div>
+        <div class="form-group"><label class="form-label">Message</label><textarea class="form-textarea" placeholder="Your message here..." required></textarea></div>
+        <button type="submit" class="form-submit" id="submitBtn">Send Message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo"><span>FABLAB</span></div>
+  <div class="footer-copy">© 2026 Tina Jogawe — All Rights Reserved</div>
+  <div class="footer-socials">
+    <a href="https://github.com/tinajogawe" target="_blank"><svg viewBox="0 0 24 24"><use href="#icon-github"/></svg>GitHub</a>
+    <a href="https://www.linkedin.com/in/tina-jogawe-a1b759385" target="_blank"><svg viewBox="0 0 24 24"><use href="#icon-linkedin"/></svg>LinkedIn</a>
+    <a href="https://www.instagram.com/_cooked_fr_" target="_blank"><svg viewBox="0 0 24 24"><use href="#icon-instagram"/></svg>Instagram</a>
+    <a href="mailto:tinajogawe53@gmail.com"><svg viewBox="0 0 24 24"><use href="#icon-email"/></svg>Email</a>
+  </div>
+</footer>
+
+<div id="java-module-overlay" aria-hidden="true">
+  <div class="java-module-modal" role="dialog" aria-modal="true" aria-labelledby="java-module-title">
+    <div id="java-module-content"></div>
+  </div>
+</div>
+
+<script>
+const tc=document.getElementById('c-trail'),ctx2=tc && tc.getContext('2d');
+const cursorRing=document.getElementById('cursorRing'),cursorDot=document.getElementById('cursorDot'),cursorLabel=document.getElementById('c-label');
+function resizeTrail(){if(tc){tc.width=window.innerWidth;tc.height=window.innerHeight}}
+resizeTrail();window.addEventListener('resize',resizeTrail);
+let mx=window.innerWidth/2,my=window.innerHeight/2,rx=mx,ry=my;
+const trail=[];for(let i=0;i<18;i++)trail.push({x:mx,y:my});
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
+const interactive=document.querySelectorAll('a,button,.tag,.lang-card,.module-card,.edu-card-new,.stat-block,.project-card,.form-input,.form-textarea');
+interactive.forEach(el=>{
+  el.addEventListener('mouseenter',()=>{document.body.classList.add('cursor-hover'); if(cursorLabel){const tag=el.tagName.toLowerCase(); cursorLabel.textContent=tag==='a'?'OPEN':tag==='button'?'ACTIVATE':(el.classList.contains('project-card')?'VIEW':'SCAN');}});
+  el.addEventListener('mouseleave',()=>document.body.classList.remove('cursor-hover'));
+});
+function lerp(a,b,t){return a+(b-a)*t}
+function animTrail(){
+  if(!ctx2){return requestAnimationFrame(animTrail)}
+  ctx2.clearRect(0,0,tc.width,tc.height);
+  rx=lerp(rx,mx,.18);ry=lerp(ry,my,.18);
+  if(cursorRing)cursorRing.style.transform=`translate3d(${rx}px,${ry}px,0) translate(-50%,-50%)`;
+  if(cursorDot)cursorDot.style.transform=`translate3d(${mx}px,${my}px,0) translate(-50%,-50%)`;
+  if(cursorLabel)cursorLabel.style.transform=`translate3d(${mx}px,${my}px,0) translate(18px,-24px)`;
+  trail[0].x=mx;trail[0].y=my;
+  for(let i=1;i<trail.length;i++){trail[i].x=lerp(trail[i].x,trail[i-1].x,.58);trail[i].y=lerp(trail[i].y,trail[i-1].y,.58)}
+  ctx2.beginPath();
+  ctx2.moveTo(trail[0].x,trail[0].y);
+  for(let i=1;i<trail.length;i++)ctx2.lineTo(trail[i].x,trail[i].y);
+  const g=ctx2.createLinearGradient(trail[trail.length-1].x,trail[trail.length-1].y,mx,my);
+  g.addColorStop(0,'rgba(98,232,255,0)');g.addColorStop(.55,'rgba(98,232,255,.08)');g.addColorStop(1,'rgba(217,246,255,.52)');
+  ctx2.strokeStyle=g;ctx2.lineWidth=2;ctx2.lineCap='round';ctx2.stroke();
+  for(let i=3;i<trail.length;i+=3){
+    const t=1-i/trail.length;
+    ctx2.beginPath();ctx2.arc(trail[i].x,trail[i].y,1.2+t*1.7,0,Math.PI*2);
+    ctx2.fillStyle=`rgba(124,255,196,${t*.45})`;ctx2.fill();
+  }
+  requestAnimationFrame(animTrail);
+}
+animTrail();
+const cv=document.getElementById('eerie-canvas'),cx=cv.getContext('2d');
+function rsz(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight}rsz();
+window.addEventListener('resize',rsz);
+const PCOLS2=['#62e8ff','#1aa7ff','#7cffc4','#d9f6ff'];
+class P{constructor(){this.init(true)}init(r){this.x=Math.random()*cv.width;this.y=r?Math.random()*cv.height:cv.height+10;this.sz=Math.random()*1.4+.2;this.vy=-(Math.random()*.28+.06);this.vx=(Math.random()-.5)*.18;this.a=Math.random()*.4+.05;this.col=PCOLS2[Math.floor(Math.random()*PCOLS2.length)];this.l=0;this.m=Math.random()*380+180}u(){this.x+=this.vx;this.y+=this.vy;this.l++;if(this.l>this.m||this.y<-10)this.init(false)}d(){const p=this.l/this.m,f=p<.1?p/.1:p>.8?(1-p)/.2:1;cx.globalAlpha=this.a*f;cx.fillStyle=this.col;cx.beginPath();cx.arc(this.x,this.y,this.sz,0,Math.PI*2);cx.fill()}}
+const pts=[];for(let i=0;i<90;i++)pts.push(new P());
+class W{constructor(){this.r2()}r2(){this.x=Math.random()*cv.width;this.y=Math.random()*cv.height;this.r=Math.random()*180+60;this.a=Math.random()*.016+.004;this.col=PCOLS2[Math.floor(Math.random()*PCOLS2.length)];this.vx=(Math.random()-.5)*.14;this.vy=(Math.random()-.5)*.07;this.l=0;this.m=Math.random()*700+300}u(){this.x+=this.vx;this.y+=this.vy;this.l++;if(this.l>this.m)this.r2()}d(){const p=this.l/this.m,f=p<.15?p/.15:p>.7?(1-p)/.3:1;const g=cx.createRadialGradient(this.x,this.y,0,this.x,this.y,this.r);g.addColorStop(0,this.col+Math.round(this.a*f*255).toString(16).padStart(2,'0'));g.addColorStop(1,'rgba(0,0,0,0)');cx.globalAlpha=1;cx.fillStyle=g;cx.beginPath();cx.arc(this.x,this.y,this.r,0,Math.PI*2);cx.fill()}}
+const ws=[];for(let i=0;i<10;i++)ws.push(new W());
+let ft=0;
+function bg(){cx.clearRect(0,0,cv.width,cv.height);ft+=.003;const g=cx.createRadialGradient(cv.width*.5+Math.sin(ft)*60,cv.height*.8,0,cv.width*.5+Math.sin(ft)*60,cv.height*.8,cv.width*.6);g.addColorStop(0,'rgba(20,20,30,.1)');g.addColorStop(1,'rgba(0,0,0,0)');cx.globalAlpha=1;cx.fillStyle=g;cx.fillRect(0,0,cv.width,cv.height);ws.forEach(w=>{w.u();w.d()});pts.forEach(p=>{p.u();p.d()});cx.globalAlpha=1;requestAnimationFrame(bg)}
+bg();
+const obs=new IntersectionObserver((entries)=>{entries.forEach((e,i)=>{if(e.isIntersecting){e.target.style.transitionDelay=(i*.06)+'s';e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+document.querySelectorAll('.hero-tag,.hero-name,.hero-sub,.hero-bio,.hero-btns').forEach((el,i)=>{
+  el.style.transition=`opacity .9s ease ${i*.18}s,transform .9s ease ${i*.18}s`;el.style.transform='translateY(24px)';
+  setTimeout(()=>{el.style.opacity='1';el.style.transform='translateY(0)'},120);
+});
+function handleSubmit(e){
+  e.preventDefault();const btn=document.getElementById('submitBtn');
+  btn.textContent='Sending...';btn.style.background='#1e1e28';btn.style.color='#7a7a96';
+  setTimeout(()=>{btn.textContent='Message Sent ✓';btn.style.background='rgba(107,203,119,.12)';btn.style.color='#6bcb77';
+  setTimeout(()=>{btn.textContent='Send Message →';btn.style.background='var(--cyan)';btn.style.color='#041016';e.target.reset()},3000)},1500);
+}
+const secs=document.querySelectorAll('section[id]'),nls=document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll',()=>{let c='';secs.forEach(s=>{if(window.scrollY>=s.offsetTop-140)c=s.id});nls.forEach(l=>{l.style.color=l.getAttribute('href').slice(1)===c?'var(--white)':''})});
+
+/* ============================================================
+   JAVA PROGRAMMING MODULE
+   The Java module below is the full module content from the
+   reference portfolio. Nothing else on the portfolio is changed.
+   ============================================================ */
+const javaModuleData = {
+
+    accent: '#e0a458',
+    icon: 'fa-solid fa-mug-hot',
+    number: 'MODULE-01',
+    title: 'Java Programming',
+    sub: 'Core Java · OOP · Data Structures — from setting up the JDK to building structured, object-oriented applications.',
+    days: [
+      { icon: 'fa-solid fa-code', label: 'Day 1', title: 'Introduction to Java &amp; Setup', demoKey: 'jday1',
+        files: ['Biodata.java'],
+        points: [
+        'Installed JDK &amp; set up an IDE',
+        'Wrote &amp; ran first Java program' ] },
+      { icon: 'fa-solid fa-hashtag', label: 'Day 2', title: 'Variables, Data Types &amp; Operators', demoKey: 'jday2',
+        files: ['ArithematicOperator.java','Unary.java','Assignement.java','Relational.java','Bitwise.java','SquareCube.java','SimpleInterest.java','Day2.java','Pattern.java'],
+        points: [
+        'Arithmetic, unary &amp; assignment operators',
+        'Relational &amp; bitwise operators',
+        'Practice programs &amp; pattern printing' ] },
+      { icon: 'fa-solid fa-code-branch', label: 'Day 3', title: 'Control Statements', demoKey: 'jday3',
+        files: ['If.java','Ifelse.java','Ifelseif.java','Nestedif.java','Switch.java','Forloop.java','Whileloop.java','Dowhileloop.java','Day3.java','BreakContinue.java','Star.java'],
+        points: [
+        'Conditionals &amp; switch statements',
+        'Loops: for, while &amp; do-while',
+        'break, continue &amp; star pattern' ] },
+      { icon: 'fa-solid fa-table-list', label: 'Day 4', title: 'Methods &amp; Arrays', demoKey: 'jday4',
+        files: ['Day4.java','Add.java','Array.java'],
+        points: [
+        'Custom methods with parameters',
+        '1D arrays with Scanner input' ] },
+      { icon: 'fa-solid fa-cubes', label: 'Day 5', title: 'Classes &amp; Objects', demoKey: 'jday5',
+        files: ['Day5.java','Encapsulation.java'],
+        points: [
+        'Classes, objects &amp; methods',
+        'Intro to encapsulation' ] },
+      { icon: 'fa-solid fa-screwdriver-wrench', label: 'Day 6', title: 'Constructors', demoKey: 'jday6',
+        files: ['p.java','b.java','Student.java','Parameterized.java','CallConstructor.java'],
+        points: [
+        'Default &amp; parameterized constructors',
+        '<code>this</code> keyword &amp; constructor chaining' ] },
+    ],
+    finalDay: { icon: 'fa-solid fa-shapes', label: 'Day 7', title: 'The Four Pillars of OOP', demoKey: 'jday7',
+      files: ['Encapsulation.java','En.java','ExtendInheritance.java','Superinheritance.java','Polymorphismoverloading.java','PolymorphismOverriding.java','Abstractionabstract.java','AbstractionInterface.java','Mixed.java'],
+      points: [
+      'Encapsulation — private fields with getters &amp; setters',
+      'Inheritance — reusing code via <code>extends</code> &amp; <code>super</code>',
+      'Polymorphism — method overloading &amp; overriding',
+      'Abstraction — abstract classes &amp; interfaces',
+      'Mixed.java — all four pillars combined in one program' ] },
+    projects: [
+      { tag: 'Java Project', title: 'Digital Detective', desc: "A console-based detective game with three case files, suspect investigations, evidence tracking, scoring, and rankings, built in core Java using classes, methods, conditionals, loops, and user input.", tags: ['Java','OOP','Console'], demoKey: 'digitaldetective' }
+    ],
+    tech: [ ['fa-brands fa-java','Java'], ['fa-solid fa-code','JDK'], ['fa-solid fa-terminal','Compiler / JVM'], ['fa-solid fa-cubes','OOP Concepts'], ['fa-solid fa-sitemap','Class Hierarchies'], ['fa-solid fa-table-list','Arrays'], ['fa-brands fa-github','GitHub'], ['fa-solid fa-code-branch','Version Control'] ],
+    reflection: "This module was my <strong>first real introduction to Object-Oriented Programming</strong>. Coming from procedural scripting in JavaScript, thinking in terms of classes and objects took a mental shift — but it also made complex problems feel far more organized.<br><br>The biggest challenge was <strong>understanding constructors and how objects initialize</strong> — moving from default constructors to parameterized ones and finally chaining them with <code>this()</code>. Once that clicked, building structured programs felt much more natural."
+  
+};
+
+const demoData = {
+  jday1: {
+    title: 'Day 1 — Introduction to Java & Setup',
+    files: [
+      { label: 'Biodata.java', code: `class Biodata{
+    public static void main(String[] args){
+        
+        System.out.println("Name        : Tina Jogawe");
+        System.out.println("Age         : 18");
+        System.out.println("Gender      : Female");
+        System.out.println("Course      : B.E. Computer Science and Engineering");
+        System.out.println("College     : SSGMCE");
+        System.out.println("City        : Hinganghat, Wardha");
+        System.out.println("State       : Maharashtra");
+        System.out.println("Hobbies     : Learning new languages, reading novels and playing chess");
+        System.out.println("Goal        : Pilot");
+        
+    }
+}` }
+    ],
+    output: `Name        : Tina Jogawe
+Age         : 18
+Gender      : Female
+Course      : B.E. Computer Science and Engineering
+College     : SSGMCE
+City        : Hinganghat, Wardha
+State       : Maharashtra
+Hobbies     : Learning new languages, reading novels and playing chess
+Goal        : Pilot`
+  },
+  jday2: {
+    title: 'Day 2 — Variables, Data Types & Operators',
+    files: [
+      { label: 'ArithematicOperator.java', code: `public class ArithematicOperator {
+    public static void main(String[] args) {
+        int a=10 , b=3;
+        System.out.println("sum=" +(a+b));
+        System.out.println("difference=" +(a-b));
+        System.out.println("multiply=" +(a*b));
+        System.out.println("divide="+(a/b));
+        System.out.println("modulus="+(a%b));
+    }
+}` },
+      { label: 'Unary.java', code: `import java.util.Scanner;
+
+public class Unary {
+    public static void main(String[] args) {
+        int a = 5 , y=a;
+        y=a++;
+        System.out.println("After ++ =" + a);
+        y=a--;
+        System.out.println("After -- =" + a);   
+    }
+}` },
+      { label: 'Assignement.java', code: `import java.util.Scanner;
+
+public class Assignement {
+    public static void main(String[] args) {
+        int a =10;
+        a+=5;
+        System.out.println("After="+a);
+        a-=10;
+        System.out.println("After="+a);
+        a*=10;
+        System.out.println("After="+a);
+        a/=5;
+        System.out.println("After="+a);
+        
+    }
+    }` },
+      { label: 'Relational.java', code: `import java.util.Scanner;
+
+public class Relational {
+    public static void main(String[] args) {
+        int a =12 , b=20  ;
+        System.out.println(a==b);
+        System.out.println(a!=b);
+        System.out.println(a>b);
+        System.out.println(a<b);
+    }
+}` },
+      { label: 'Bitwise.java', code: `import java.util.Scanner;
+
+public class Bitwise {
+    public static void main(String[] args) {
+        int a =5 , b=2;
+        System.out.println(a&b);
+        System.out.println(a|b);
+    }
+}` },
+      { label: 'SquareCube.java', code: `import java.util.Scanner;
+
+public class SquareCube {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+
+        int square = num * num;
+        int cube = num * num * num;
+
+        System.out.println("Square = " + square);
+        System.out.println("Cube = " + cube);
+
+    }
+}` },
+      { label: 'SimpleInterest.java', code: `import java.util.Scanner;
+
+public class SimpleInterest {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter Principal Amount: ");
+        double principal = sc.nextDouble();
+
+        System.out.print("Enter Rate of Interest: ");
+        double rate = sc.nextDouble();
+
+        System.out.print("Enter Time (in years): ");
+        double time = sc.nextDouble();
+
+        double simpleInterest = (principal * rate * time) / 100;
+
+        System.out.println("Simple Interest = " + simpleInterest);
+    }
+}` },
+      { label: 'Day2.java', code: `import java.util.*;
+class Day2{
+    public static void main (String arg[]){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("enter marks 1 ");
+        int marks1 = sc.nextInt();
+        System.out.print("enter marks 2 ");
+        int marks2 = sc.nextInt();
+        System.out.print("enter marks 3 ");
+        int marks3 = sc.nextInt();
+    }
+}` },
+      { label: 'Pattern.java', code: `class Pattern{
+    public static void main (String args[]){
+        System.out.println("*");
+        System.out.println("**");
+        System.out.println("***");
+        System.out.println("****");
+        System.out.println("*****");
+        System.out.println("******");
+    }
+}` }
+    ],
+    output: `ArithematicOperator.java
+sum=13
+difference=7
+multiply=30
+divide=3
+modulus=1
+
+Unary.java
+After ++ =6
+After -- =5
+
+Assignement.java
+After=15
+After=5
+After=50
+After=10
+
+Relational.java
+false
+true
+false
+true
+
+Bitwise.java
+0
+7
+
+SquareCube.java / SimpleInterest.java / Day2.java
+These read values with Scanner, so output depends on
+whatever numbers are entered at the console.
+
+Pattern.java
+*
+**
+***
+****
+*****
+******`
+  },
+  jday3: {
+    title: 'Day 3 — Control Statements',
+    files: [
+      { label: 'If.java', code: `import java.util.*;
+class If{
+    public static void main(String[] args) {
+        int age= 22;
+        if (age>=18){
+        System.out.println("You have the right to Vote");
+        }
+  }
+}` },
+      { label: 'Ifelse.java', code: `import java.util.*;
+class Ifelse{
+    public static void main(String[] args) {
+        int marks=30;
+        if (marks>=35){
+        System.out.println("Pass");
+        }
+        else{
+            System.out.println("Fail");
+        }
+  }
+}` },
+      { label: 'Ifelseif.java', code: `import java.util.*;
+class Ifelseif{
+    public static void main(String[] args) {
+        int marks=82;
+        if (marks>=90){
+        System.out.println("Grade A");
+        }
+        else if (marks>=75){
+            System.out.println("Grade B");
+        }
+        else{
+            System.out.println("Grade C");
+        }
+  }
+}` },
+      { label: 'Nestedif.java', code: `public class Nestedif {
+    public static void main(String[] args) {
+
+        int age = 20;
+        boolean hasLicense = true;
+
+        if (age >= 18) {
+            if (hasLicense) {
+                System.out.println("You can drive.");
+            }
+        }
+    }
+}` },
+      { label: 'Switch.java', code: `import java.util.*;
+class Switch{
+    public static void main(String[] args) {
+        int Day=3;
+         switch (Day) {
+            case 1 :
+                System.out.println("Monday");
+                break;
+                case 2 :
+                System.out.println("Tuesday");
+                break;
+                case 3:
+                System.out.println("Wedensday");
+                break;
+                case 4 :
+                System.out.println("Thursday");
+                break;
+                case 5 :
+                System.out.println("Friday");
+                break;
+                case 6 :
+                System.out.println("Saturday");
+                break;
+                case 7 :
+                System.out.println("Sunday");
+                break;
+                default:
+                System.out.println("Invalid Day");
+
+                
+        }
+  }
+}` },
+      { label: 'Forloop.java', code: `import java.util.*;
+class Forloop{
+    public static void main(String[] args) {
+        for(int i=1 ; i<=5 ; i++){
+            System.out.println("Count:" + i);
+        }  }
+}` },
+      { label: 'Whileloop.java', code: `import java.util.*;
+class Whileloop{
+    public static void main(String[] args) {
+         int i = 1;
+    while (i <= 5) {
+      System.out.println("Count: " + i);
+      i++;
+     }
+   }
+}` },
+      { label: 'Dowhileloop.java', code: `import java.util.*;
+class Dowhileloop{
+    public static void main(String[] args) {
+         int i = 1;
+    do {
+      System.out.println("Count: " + i);
+      i++;
+    } while (i <= 5);
+  }
+}` },
+      { label: 'Day3.java', code: `import java.util.*;
+class Day3{
+    public static void main(String[] args) {
+        int salary = 20000;
+        int bonus = 500;
+
+        salary += bonus;
+
+        System.out.println("Updated salary: " + salary);
+    }
+}` },
+      { label: 'BreakContinue.java', code: `import java.util.*;
+class BreakContinue{
+    public static void main(String[] args) {
+         for (int i = 1; i <= 5; i++) {
+      if (i == 3) {
+        continue;
+      }
+      if (i == 5) {
+        break;
+      }
+      System.out.println("i = " + i);
+    }
+  }
+}` },
+      { label: 'Star.java', code: `public class Star {
+    public static void main(String[] args){
+        for (int i = 1; i <= 5; i++) {
+            for (int j = 1; j <= 5 - i; j++) {
+                System.out.print("  ");
+            }
+            for (int j = 1; j <= i; j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}` }
+    ],
+    output: `If.java
+You have the right to Vote
+
+Ifelse.java
+Fail
+
+Ifelseif.java
+Grade B
+
+Nestedif.java
+You can drive.
+
+Switch.java
+Wedensday
+
+Forloop.java
+Count:1
+Count:2
+Count:3
+Count:4
+Count:5
+
+Whileloop.java / Dowhileloop.java
+Count: 1
+Count: 2
+Count: 3
+Count: 4
+Count: 5
+
+Day3.java
+Updated salary: 20500
+
+BreakContinue.java
+i = 1
+i = 2
+i = 4
+
+Star.java
+        * 
+      * * 
+    * * * 
+  * * * * 
+* * * * * `
+  },
+  jday4: {
+    title: 'Day 4 — Methods & Arrays',
+    files: [
+      { label: 'Day4.java', code: `public class Day4 {
+    static void greet(){
+        System.out.println("Hello");
+
+    }
+            public static void main(String arg[]){
+            greet();
+}
+    
+}` },
+      { label: 'Add.java', code: `public class Add{
+    public static void square(int num){
+        System.out.println(num*num);
+        }
+        public static void cube(int num){
+        System.out.println(num*num*num);
+        }
+        public static void main(String[] args) {
+            square(2);
+            cube(2);
+        }
+   }` },
+      { label: 'Array.java', code: `import java.util.*;
+public class Array {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("enter size: ");
+        int size = sc.nextInt();
+
+        int num[] = new int[size];
+
+        //input 
+        for(int i=0;i<size;i++){
+            num[i]=sc.nextInt();
+        }
+
+        System.out.println("array is: ");
+        for(int i=0;i<size;i++){
+            System.out.println(num[i]);
+        }
+}
+    
+}` }
+    ],
+    output: `Day4.java
+Hello
+
+Add.java
+4
+8
+
+Array.java
+Reads a size and that many integers with Scanner, then
+prints them back — output depends on the values entered.`
+  },
+  jday5: {
+    title: 'Day 5 — Classes & Objects',
+    files: [
+      { label: 'Day5.java (Student class + object)', code: `class Student {
+  // Attributes
+  String name;
+  int age;
+
+  // Constructor
+  Student() {
+    System.out.println("Object Created");
+  }
+
+  // Method
+  void display() {
+    System.out.println("Name : " + name);
+    System.out.println("Age  : " + age);
+  }
+}
+
+public class Day5 {
+ public static void main(String[] args) {
+  Student s1 = new Student();  // Object
+  s1.name = "Tina";
+  s1.age = 18;
+  s1.display();
+ }
+}` },
+      { label: 'Encapsulation.java', code: `class Student1 {
+    private String name = "Tina";
+
+    public String getName() {
+        return name;
+    }
+}
+
+public class Encapsulation {
+    public static void main(String[] args) {
+        Student1 s = new Student1();
+        System.out.println(s.getName());
+    }
+}` }
+    ],
+    output: `Day5.java
+Object Created
+Name : Tina
+Age  : 18
+
+Encapsulation.java
+Tina`
+  },
+  jday6: {
+    title: 'Day 6 — Constructors',
+    files: [
+      { label: 'p.java (default constructor)', code: `public class p {
+    int a,b,c;
+    p(){
+        a=10;
+        b=20;
+        c=10+20;
+    
+    }
+    void show() {
+        System.out.println(a+" "+b+" "+c);
+    }
+}
+class Defaultconstructor {
+    public static void main(String[] args) {
+        p r= new p();
+        r.show();
+    }
+}` },
+      { label: 'b.java (default constructor)', code: `public class b {
+    int a; String name;
+    b(){
+        a=0;
+        name= null;
+    
+     }
+    void show() {
+        System.out.println(a+" "+name);
+    }
+}
+class Constructor{
+    public static void main(String[] args) {
+        b r= new b();
+        r.show();
+    }
+}` },
+      { label: 'Student.java (this keyword)', code: `public class Student {
+    String name;
+    int age;
+
+    Student(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+
+    void show() {
+        System.out.println(this.name);
+         System.out.println(this.age);
+    }
+
+    public static void main(String[] args) {
+        Student s = new Student("Tina", 18);
+        s.show();
+    }
+}` },
+      { label: 'Parameterized.java', code: `public class Parameterized{
+    int x ,y;
+    Parameterized (int a,int b){
+        x=a; y=b;
+    }
+    void show(){
+        System.out.println(x+" "+y);
+    }
+}
+class Parameter{
+    public static void main(String[] args) {
+        Parameterized r = new Parameterized(10 , 20);
+        r.show();
+    }
+}` },
+      { label: 'CallConstructor.java (this() chaining)', code: `public class CallConstructor {
+    CallConstructor(){
+      this(10);
+    }
+    CallConstructor(int a){
+        System.out.println(a);
+    }
+    public static void main(String[] args) {
+        CallConstructor r = new CallConstructor(18);
+    }
+}` }
+    ],
+    output: `p.java
+10 20 30
+
+b.java
+0 null
+
+Student.java
+Tina
+18
+
+Parameterized.java
+10 20
+
+CallConstructor.java
+18`
+  },
+  jday7: {
+    title: 'Day 7 — The Four Pillars of OOP',
+    files: [
+      { label: 'Encapsulation.java', code: `class Student1 {
+    private String name = "Tina";
+
+    public String getName() {
+        return name;
+    }
+}
+
+public class Encapsulation {
+    public static void main(String[] args) {
+        Student1 s = new Student1();
+        System.out.println(s.getName());
+    }
+}` },
+      { label: 'En.java (getters &amp; setters)', code: `public class En {
+    private int value;
+    public void setvalue(int value){
+        this.value=value;
+    }
+    public int getvalue(){
+
+        return value;
+    }
+
+    
+}
+class B{
+    public static void main(String[] args) {
+        En s = new En();
+        s.setvalue(10);
+        System.out.println("Value is"+s.getvalue());
+    }
+}` },
+      { label: 'ExtendInheritance.java', code: `class Vehicle {
+    void start() {
+        System.out.println("Vehicle Started");
+    }
+}
+ 
+class Car extends Vehicle {
+}
+ 
+public class ExtendInheritance {
+    public static void main(String[] args) {
+        Car c = new Car();
+        c.start();
+    }
+}` },
+      { label: 'Superinheritance.java (super keyword)', code: `class Vehicle {
+    Vehicle(String name) {
+        System.out.println("Vehicle: " + name);
+    }
+}
+ 
+class Car extends Vehicle {
+    Car(String name) {
+        super(name);
+    }
+}
+ 
+public class Superinheritance {
+    public static void main(String[] args) {
+        Car c = new Car("Tesla");
+    }
+}` },
+      { label: 'Polymorphismoverloading.java', code: `class Demo {
+    void add(int a, int b) {
+        System.out.println(a + b);
+    }
+    void add(int a, int b, int c) {
+        System.out.println(a + b + c);
+    }
+    void add(int a, int b, int c,int d) {
+        System.out.println(a + b + c + d);
+    }
+}
+ 
+public class Polymorphismoverloading {
+    public static void main(String[] args) {
+        Demo d = new Demo();
+        d.add(10, 20);
+        d.add(10, 20, 30);
+        d.add(10,20,30,40);
+    }
+}` },
+      { label: 'PolymorphismOverriding.java', code: `class Animal {
+    void sound() {
+        System.out.println("Animal Sound");
+    }
+}
+ 
+class Dog extends Animal {
+    void sound() {
+        System.out.println("Dog Barks");
+    }
+}
+ 
+public class PolymorphismOverriding {
+    public static void main(String[] args) {
+        Dog d = new Dog();
+        d.sound();
+    }
+}` },
+      { label: 'Abstractionabstract.java', code: `abstract class Animal {
+    abstract void sound();
+}
+ 
+class Dog extends Animal {
+    void sound() {
+        System.out.println("Dog Barks");
+    }
+}
+ 
+public class Abstractionabstract {
+    public static void main(String[] args) {
+        Dog d = new Dog();
+        d.sound();
+    }
+}` },
+      { label: 'AbstractionInterface.java', code: `interface Payable {
+    void pay();
+}
+ 
+class Employee implements Payable {
+    public void pay() {
+        System.out.println("Salary Paid");
+    }
+}
+ 
+public class AbstractionInterface {
+    public static void main(String[] args) {
+        Employee e = new Employee();
+        e.pay();
+    }
+}` },
+      { label: 'Mixed.java (all four pillars together)', code: `abstract class Vehicle {                 // Abstraction
+    private String name;                 // Encapsulation
+    public Vehicle(String name) { 
+        this.name = name; 
+    }
+    // Getter
+    public String getName() { 
+        return name; 
+    }  
+    abstract void start();               // no body here
+    void start(String mode) {            // Overloading
+        System.out.println(getName() + " starting: " + mode);
+    }
+}
+class Car extends Vehicle {              // Inheritance
+    public Car(String name) { 
+        super(name); 
+    }
+    void start() {                       // Overriding
+        System.out.println(getName() + " engine started");
+    }
+}
+public class Mixed {
+    public static void main(String[] args) {
+        Car c = new Car("Tesla");
+        c.start();
+        c.start("Sport");
+    }
+}` }
+    ],
+    output: `Encapsulation.java
+Tina
+
+En.java
+Value is10
+
+ExtendInheritance.java
+Vehicle Started
+
+Superinheritance.java
+Vehicle: Tesla
+
+Polymorphismoverloading.java
+30
+60
+100
+
+PolymorphismOverriding.java
+Dog Barks
+
+Abstractionabstract.java
+Dog Barks
+
+AbstractionInterface.java
+Salary Paid
+
+Mixed.java
+Tesla engine started
+Tesla starting: Sport`
+  },
+  digitaldetective: {
+    title: 'Digital Detective',
+    files: [
+      { label: 'DigitalDetective.java', code: "import java.util.*;\n\npublic class DigitalDetective {\n\n    static Scanner sc = new Scanner(System.in);\n\n    static String detectiveName;\n    static int score = 0;\n    static int evidence = 0;\n\n    public static void main(String[] args) {\n\n        System.out.println(\"================================================\");\n        System.out.println(\"              DIGITAL DETECTIVE 🕵️\");\n        System.out.println(\"================================================\");\n        System.out.println();\n        System.out.print(\"Enter your detective name: \");\n        detectiveName = sc.nextLine();\n\n        System.out.println(\"\\nWelcome, Detective \" + detectiveName + \".\");\n        System.out.println(\"Three cases are waiting for you.\");\n        System.out.println(\"Every suspect has a secret.\");\n        System.out.println(\"Every clue has a purpose.\");\n        System.out.println(\"And not every lie means murder.\");\n        System.out.println();\n\n        mainMenu();\n\n        sc.close();\n    }\n\n    static void mainMenu() {\n\n        boolean running = true;\n\n        while (running) {\n\n            System.out.println(\"\\n================================================\");\n            System.out.println(\"                  CASE FILES\");\n            System.out.println(\"================================================\");\n            System.out.println(\"1. Case #001 - The Midnight Necklace\");\n            System.out.println(\"2. Case #002 - The Locked Room\");\n            System.out.println(\"3. Case #003 - The Vanishing Witness\");\n            System.out.println(\"4. Exit\");\n            System.out.println(\"================================================\");\n\n            System.out.print(\"Choose a case: \");\n\n            int choice = readInt();\n\n            switch (choice) {\n\n                case 1:\n                    resetCase();\n                    caseOne();\n                    break;\n\n                case 2:\n                    resetCase();\n                    caseTwo();\n                    break;\n\n                case 3:\n                    resetCase();\n                    caseThree();\n                    break;\n\n                case 4:\n                    running = false;\n                    System.out.println(\"\\nThe case files are closed.\");\n                    System.out.println(\"Until the next mystery, Detective.\");\n                    break;\n\n                default:\n                    System.out.println(\"\\nInvalid choice.\");\n            }\n        }\n    }\n\n    static void resetCase() {\n        score = 0;\n        evidence = 0;\n    }\n\n    static int readInt() {\n\n        while (true) {\n\n            String input = sc.nextLine();\n\n            try {\n                return Integer.parseInt(input);\n            } catch (Exception e) {\n                System.out.print(\"Enter a valid number: \");\n            }\n        }\n    }\n\n    static void pause() {\n        System.out.println(\"\\nPress ENTER to continue...\");\n        sc.nextLine();\n    }\n\n    static void caseOne() {\n\n        System.out.println(\"\\n================================================\");\n        System.out.println(\"             CASE #001\");\n        System.out.println(\"          THE MIDNIGHT NECKLACE\");\n        System.out.println(\"================================================\");\n\n        System.out.println(\"\\n11:47 PM.\");\n        System.out.println(\"A storm is raging outside the Sharma mansion.\");\n        System.out.println(\"Eight people were inside.\");\n        System.out.println(\"The lights went out for exactly 94 seconds.\");\n        System.out.println(\"When they came back...\");\n        System.out.println();\n        System.out.println(\"A diamond necklace worth ₹4.8 crore was gone.\");\n        System.out.println();\n        System.out.println(\"No broken windows.\");\n        System.out.println(\"No forced doors.\");\n        System.out.println(\"No stranger was seen entering.\");\n        System.out.println();\n        System.out.println(\"Someone inside the mansion took it.\");\n\n        pause();\n\n        System.out.println(\"\\nSUSPECTS\");\n        System.out.println(\"--------------------------------\");\n        System.out.println(\"1. Arjun Sharma - Owner's son\");\n        System.out.println(\"2. Meera Sharma - Owner's daughter\");\n        System.out.println(\"3. Kabir Malhotra - Family lawyer\");\n        System.out.println(\"4. Riya Kapoor - Event manager\");\n        System.out.println(\"5. Dev Mehta - Security consultant\");\n        System.out.println(\"6. Ananya Rao - Jewelry designer\");\n        System.out.println(\"7. Sameer Khan - Photographer\");\n        System.out.println(\"8. Vikram Shah - Business partner\");\n\n        pause();\n\n        investigateMansion();\n        investigateTimeline();\n        interviewCaseOne();\n        caseOneTwist();\n        finalCaseOne();\n\n        caseResult(\"CASE #001\");\n    }\n\n    static void investigateMansion() {\n\n        System.out.println(\"\\n================================================\");\n        System.out.println(\"             CRIME SCENE\");\n        System.out.println(\"================================================\");\n\n        System.out.println(\"Where do you investigate?\");\n        System.out.println(\"1. Jewelry room\");\n        System.out.println(\"2. Ballroom\");\n        System.out.println(\"3. Security office\");\n        System.out.println(\"4. Balcony\");\n\n        int choice = readInt();\n\n        if (choice == 1) {\n\n            System.out.println(\"\\nThe jewelry room is perfectly clean.\");\n            System.out.println(\"Too clean.\");\n            System.out.println();\n            System.out.println(\"The display case has no fingerprints.\");\n            System.out.println(\"But underneath it, you find a tiny\");\n            System.out.println(\"piece of black thread.\");\n\n            evidence++;\n            score += 15;\n\n        } else if (choice == 2) {\n\n            System.out.println(\"\\nYou inspect the ballroom.\");\n            System.out.println(\"A champagne glass is shattered near the stage.\");\n            System.out.println(\"Inside the glass is a small smear of red lipstick.\");\n\n            evidence++;\n            score += 10;\n\n        } else if (choice == 3) {\n\n            System.out.println(\"\\nThe security system recorded the blackout.\");\n            System.out.println(\"But something is strange.\");\n            System.out.println();\n            System.out.println(\"The camera in the jewelry hallway\");\n            System.out.println(\"stopped recording 11 seconds BEFORE\");\n            System.out.println(\"the power went out.\");\n\n            evidence++;\n            score += 25;\n\n        } else if (choice == 4) {\n\n            System.out.println(\"\\nThe balcony door is wet from the storm.\");\n            System.out.println(\"You find muddy footprints.\");\n            System.out.println();\n            System.out.println(\"But the footprints lead INTO the balcony.\");\n            System.out.println(\"Not out of the mansion.\");\n\n            evidence++;\n            score += 20;\n\n        } else {\n\n            System.out.println(\"\\nYou find nothing useful.\");\n        }\n\n        pause();\n    }\n\n    static void investigateTimeline() {\n\n        System.out.println(\"\\n================================================\");\n        System.out.println(\"              TIMELINE ANALYSIS\");\n        System.out.println(\"================================================\");\n\n        System.out.println(\"The blackout lasted from 11:47:12 to 11:48:46.\");\n        System.out.println();\n        System.out.println(\"Three important events were recorded:\");\n\n        System.out.println(\"11:44 - Someone entered the jewelry room.\");\n        System.out.println(\"11:46 - Security camera stopped.\");\n        System.out.println(\"11:47 - Power failure.\");\n        System.out.println(\"11:48 - Power restored.\");\n        System.out.println(\"11:49 - Necklace reported missing.\");\n\n        System.out.println();\n        System.out.println(\"One detail bothers you.\");\n        System.out.println();\n        System.out.println(\"The necklace was last photographed at 11:31.\");\n        System.out.println(\"The photograph shows the display case already unlocked.\");\n\n        System.out.println(\"\\nWhat does that suggest?\");\n        System.out.println(\"1. The thief needed the blackout.\");\n        System.out.println(\"2. The thief may have prepared before the blackout.\");\n        System.out.println(\"3. The necklace was never there.\");\n        System.out.println(\"4. The camera malfunctioned randomly.\");\n\n        int choice = readInt();\n\n        if (choice == 2) {\n\n            System.out.println(\"\\nCorrect.\");\n            System.out.println(\"The blackout may have been a distraction.\");\n            score += 20;\n            evidence++;\n\n        } else {\n\n            System.out.println(\"\\nThat theory doesn't fit the timeline.\");\n        }\n\n        pause();\n    }\n\n    static void interviewCaseOne() {\n\n        System.out.println(\"\\n================================================\");\n        System.out.println(\"              INTERROGATIONS\");\n        System.out.println(\"================================================\");\n\n        System.out.println(\"You can interrogate THREE suspects.\");\n        System.out.println();\n\n        for (int i = 0; i < 3; i++) {\n\n            System.out.println(\"1. Arjun\");\n            System.out.println(\"2. Meera\");\n            System.out.println(\"3. Kabir\");\n            System.out.println(\"4. Riya\");\n            System.out.println(\"5. Dev\");\n            System.out.println(\"6. Ananya\");\n            System.out.println(\"7. Sameer\");\n            System.out.println(\"8. Vikram\");\n\n            int choice = readInt();\n\n            switch (choice) {\n\n                case 1:\n                    System.out.println(\"\\nARJUN:\");\n                    System.out.println(\"\\\"I was on the terrace during the blackout.\\\"\");\n                    System.out.println(\"\\\"My sister can confirm it.\\\"\");\n                    System.out.println();\n                    System.out.println(\"You notice he keeps checking his phone.\");\n                    score += 5;\n                    break;\n\n                case 2:\n                    System.out.println(\"\\nMEERA:\");\n                    System.out.println(\"\\\"I was with Arjun.\\\"\");\n                    System.out.println(\"\\\"We were both upstairs.\\\"\");\n                    System.out.println();\n                    System.out.println(\"Her story supports Arjun.\");\n                    System.out.println(\"But she refuses to say what they were discussing.\");\n                    score += 5;\n                    break;\n\n                case 3:\n                    System.out.println(\"\\nKABIR:\");\n                    System.out.println(\"\\\"I was in the study.\\\"\");\n                    System.out.println(\"\\\"I never entered the jewelry room.\\\"\");\n                    System.out.println();\n                    System.out.println(\"You mention the black thread.\");\n                    System.out.println(\"His expression changes for half a second.\");\n                    score += 10;\n                    break;\n\n                case 4:\n                    System.out.println(\"\\nRIYA:\");\n                    System.out.println(\"\\\"I was managing the guests.\\\"\");\n                    System.out.println(\"\\\"Everyone was downstairs.\\\"\");\n                    System.out.println();\n                    System.out.println(\"She insists the balcony was locked.\");\n                    score += 5;\n                    break;\n\n                case 5:\n                    System.out.println(\"\\nDEV:\");\n                    System.out.println(\"\\\"The blackout wasn't an accident.\\\"\");\n                    System.out.println(\"\\\"Someone manually triggered the backup system.\\\"\");\n                    System.out.println();\n                    System.out.println(\"You ask how he knows.\");\n                    System.out.println();\n                    System.out.println(\"\\\"Because I designed it.\\\"\");\n                    score += 15;\n                    evidence++;\n                    break;\n\n                case 6:\n                    System.out.println(\"\\nANANYA:\");\n                    System.out.println(\"\\\"The necklace wasn't secured properly.\\\"\");\n                    System.out.println(\"\\\"Anyone with access could have taken it.\\\"\");\n                    System.out.println();\n                    System.out.println(\"She suddenly asks:\");\n                    System.out.println(\"\\\"Did you find the black thread?\\\"\");\n                    System.out.println();\n                    System.out.println(\"You never told her about it.\");\n                    score += 20;\n                    evidence++;\n                    break;\n\n                case 7:\n                    System.out.println(\"\\nSAMEER:\");\n                    System.out.println(\"\\\"I was taking photographs all night.\\\"\");\n                    System.out.println(\"\\\"I probably captured something useful.\\\"\");\n                    System.out.println();\n                    System.out.println(\"He hands you his camera.\");\n                    System.out.println(\"One photograph has been deleted.\");\n                    score += 15;\n                    evidence++;\n                    break;\n\n                case 8:\n                    System.out.println(\"\\nVIKRAM:\");\n                    System.out.println(\"\\\"I was talking to the owner.\\\"\");\n                    System.out.println(\"\\\"I never went upstairs.\\\"\");\n                    System.out.println();\n                    System.out.println(\"You check his shoes.\");\n                    System.out.println(\"There is fresh mud on them.\");\n                    score += 10;\n                    evidence++;\n                    break;\n\n                default:\n                    System.out.println(\"\\nInvalid suspect.\");\n                    i--;\n            }\n\n            System.out.println();\n        }\n\n        pause();\n    }\n\n    static void caseOneTwist() {\n\n        System.out.println(\"\\n================================================\");\n        System.out.println(\"                PLOT TWIST\");\n        System.out.println(\"================================================\");\n\n        System.out.println(\"A forensic report arrives.\");\n        System.out.println();\n        System.out.println(\"The necklace was NOT stolen during the blackout.\");\n        System.out.println();\n        System.out.println(\"The display case was opened approximately\");\n        System.out.println(\"18 minutes before the blackout.\");\n        System.out.println();\n        System.out.println(\"The blackout was staged to make the theft\");\n        System.out.println(\"look like it happened later.\");\n\n        System.out.println();\n        System.out.println(\"Then the security system reveals something worse.\");\n\n        System.out.println(\"The person who accessed the system\");\n        System.out.println(\"used a temporary administrator account.\");\n\n        System.out.println();\n        System.out.println(\"That account belonged to...\");\n        System.out.println();\n        System.out.println(\"DEV.\");\n\n        System.out.println();\n        System.out.println(\"But Dev immediately says:\");\n        System.out.println(\"\\\"Someone stole my credentials.\\\"\");\n\n        evidence += 2;\n        score += 20;\n\n        pause();\n\n        System.out.println(\"\\nYou now realize something.\");\n        System.out.println(\"There may be TWO people involved.\");\n        System.out.println();\n        System.out.println(\"One person stole the necklace.\");\n        System.out.println(\"Another person created the distraction.\");\n\n        pause();\n    }\n\n    static void finalCaseOne() {\n\n        System.out.println(\"\\n================================================\");\n        System.out.println(\"             FINAL DEDUCTION\");\n        System.out.println(\"================================================\");\n\n        System.out.println(\"Who actually stole the necklace?\");\n        System.out.println();\n        System.out.println(\"1. Arjun\");\n        System.out.println(\"2. Meera\");\n        System.out.println(\"3. Kabir\");\n        System.out.println(\"4. Riya\");\n        System.out.println(\"5. Dev\");\n        System.out.println(\"6. Ananya\");\n        System.out.println(\"7. Sameer\");\n        System.out.println(\"8. Vikram\");\n\n        int choice = readInt();\n\n        System.out.println(\"\\nYou review everything.\");\n\n        if (choice == 6) {\n\n            System.out.println(\"\\n🎯 CORRECT DEDUCTION.\");\n            System.out.println();\n            System.out.println(\"The thief was ANANYA.\");\n            System.out.println();\n            System.out.println(\"She knew exactly how the necklace was secured.\");\n            System.out.println(\"She knew the jewelry room.\");\n            System.out.println(\"She knew about the black thread.\");\n            System.out.println(\"And most importantly...\");\n            System.out.println();\n            System.out.println(\"She mentioned evidence that had never been\");\n            System.out.println(\"revealed to her.\");\n            System.out.println();\n            System.out.println(\"She had already seen the crime scene.\");\n            System.out.println();\n            System.out.println(\"But there was another twist.\");\n            System.out.println();\n            System.out.println(\"Dev DID trigger the blackout.\");\n            System.out.println(\"He wasn't the thief.\");\n            System.out.println();\n            System.out.println(\"Ananya had convinced him that the blackout\");\n            System.out.println(\"was necessary to expose a security weakness.\");\n            System.out.println();\n            System.out.println(\"He unknowingly helped her create the perfect alibi.\");\n\n            score += 40;\n\n        } else {\n\n            System.out.println(\"\\n❌ WRONG DEDUCTION.\");\n            System.out.println();\n            System.out.println(\"The evidence points toward ANANYA.\");\n            System.out.println();\n            System.out.println(\"The biggest mistake was assuming\");\n            System.out.println(\"that the blackout was when the necklace vanished.\");\n\n            score += 5;\n        }\n    }\n\n    static void caseTwo() {\n\n        System.out.println(\"\\n================================================\");\n        System.out.println(\"             CASE #002\");\n        System.out.println(\"            THE LOCKED ROOM\");\n        System.out.println(\"================================================\");\n\n        System.out.println(\"\\nA famous author, Dr. Adrian Roy, is found\");\n        System.out.println(\"dead inside his private study.\");\n        System.out.println();\n        System.out.println(\"The door was locked from the inside.\");\n        System.out.println(\"The windows were sealed.\");\n        System.out.println(\"No weapon was found.\");\n        System.out.println();\n        System.out.println(\"Six people were inside the house.\");\n\n        pause();\n\n        System.out.println(\"\\nSUSPECTS\");\n        System.out.println(\"--------------------------------\");\n        System.out.println(\"1. Naina Roy - Wife\");\n        System.out.println(\"2. Rohan Roy - Brother\");\n        System.out.println(\"3. Ishaan - Assistant\");\n        System.out.println(\"4. Tara - Publisher\");\n        System.out.println(\"5. Sameera - Neighbor\");\n        System.out.println(\"6. Kunal - Doctor\");\n\n        pause();\n\n        System.out.println(\"\\nTHE STUDY\");\n\n        System.out.println(\"\\nYou find:\");\n        System.out.println(\"1. A half-finished cup of tea.\");\n        System.out.println(\"2. A broken pocket watch.\");\n        System.out.println(\"3. A manuscript with one page missing.\");\n        System.out.println(\"4. A window covered in condensation.\");\n\n        int choice = readInt();\n\n        if (choice == 1) {\n\n            System.out.println(\"\\nThe tea contains traces of a sleeping drug.\");\n            System.out.println(\"But the dose is far too small to kill someone.\");\n            evidence++;\n            score += 20;\n\n        } else if (choice == 2) {\n\n            System.out.println(\"\\nThe pocket watch stopped at 9:17.\");\n            System.out.println(\"But the watch is eight minutes slow.\");\n            System.out.println(\"Actual time: 9:25.\");\n            evidence++;\n            score += 25;\n\n        } else if (choice == 3) {\n\n            System.out.println(\"\\nThe missing page was torn out recently.\");\n            System.out.println(\"The remaining page ends with:\");\n            System.out.println(\"\\\"If they discover what I know,\");\n            System.out.println(\"none of us will survive.\\\"\");\n            evidence += 2;\n            score += 30;\n\n        } else if (choice == 4) {\n\n            System.out.println(\"\\nThe condensation forms a strange pattern.\");\n            System.out.println(\"It looks like the number 17.\");\n            evidence++;\n            score += 10;\n        }\n\n        pause();\n\n        System.out.println(\"\\nINTERROGATION\");\n\n        System.out.println(\"Choose two suspects.\");\n\n        for (int i = 0; i < 2; i++) {\n\n            System.out.println(\"\\n1. Naina\");\n            System.out.println(\"2. Rohan\");\n            System.out.println(\"3. Ishaan\");\n            System.out.println(\"4. Tara\");\n            System.out.println(\"5. Sameera\");\n            System.out.println(\"6. Kunal\");\n\n            choice = readInt();\n\n            switch (choice) {\n\n                case 1:\n                    System.out.println(\"\\nNAINA:\");\n                    System.out.println(\"\\\"Adrian was alive when I left the room.\\\"\");\n                    System.out.println(\"\\\"He was writing.\\\"\");\n                    System.out.println(\"She refuses to discuss the missing manuscript page.\");\n                    score += 5;\n                    break;\n\n                case 2:\n                    System.out.println(\"\\nROHAN:\");\n                    System.out.println(\"\\\"My brother and I argued yesterday.\\\"\");\n                    System.out.println(\"\\\"But I didn't kill him.\\\"\");\n                    System.out.println(\"He claims he was watching television.\");\n                    score += 5;\n                    break;\n\n                case 3:\n                    System.out.println(\"\\nISHAAN:\");\n                    System.out.println(\"\\\"Dr. Roy had been paranoid for weeks.\\\"\");\n                    System.out.println(\"\\\"He kept talking about someone following him.\\\"\");\n                    System.out.println(\"His hands are shaking.\");\n                    score += 10;\n                    break;\n\n                case 4:\n                    System.out.println(\"\\nTARA:\");\n                    System.out.println(\"\\\"The missing page is worth millions.\\\"\");\n                    System.out.println(\"\\\"But I never entered his study.\\\"\");\n                    System.out.println(\"You later discover her fingerprints on the desk.\");\n                    evidence++;\n                    score += 15;\n                    break;\n\n                case 5:\n                    System.out.println(\"\\nSAMEERA:\");\n                    System.out.println(\"\\\"I heard someone arguing at 9:17.\\\"\");\n                    System.out.println(\"You check the watch.\");\n                    System.out.println(\"The time doesn't match.\");\n                    System.out.println(\"Her story may be deliberately misleading.\");\n                    score += 15;\n                    break;\n\n                case 6:\n                    System.out.println(\"\\nKUNAL:\");\n                    System.out.println(\"\\\"Adrian was sick, but not dying.\\\"\");\n                    System.out.println(\"\\\"Someone wanted it to look like a natural death.\\\"\");\n                    score += 15;\n                    evidence++;\n                    break;\n\n                default:\n                    System.out.println(\"Invalid suspect.\");\n                    i--;\n            }\n        }\n\n        pause();\n\n        System.out.println(\"\\n================================================\");\n        System.out.println(\"                 THE TWIST\");\n        System.out.println(\"================================================\");\n\n        System.out.println(\"The autopsy changes everything.\");\n        System.out.println();\n        System.out.println(\"Adrian did not die at 9:17.\");\n        System.out.println();\n        System.out.println(\"He died at approximately 9:31.\");\n        System.out.println();\n        System.out.println(\"The locked room wasn't the mystery.\");\n        System.out.println();\n        System.out.println(\"The mystery was why someone wanted\");\n        System.out.println(\"everyone to believe he died earlier.\");\n\n        System.out.println();\n        System.out.println(\"The missing manuscript page is found.\");\n        System.out.println();\n        System.out.println(\"It contains a list of names.\");\n        System.out.println();\n        System.out.println(\"Every name belongs to someone who had\");\n        System.out.println(\"received money from a secret account.\");\n\n        System.out.println();\n        System.out.println(\"The final name on the list is...\");\n        System.out.println();\n        System.out.println(\"KUNAL.\");\n\n        evidence += 2;\n        score += 25;\n\n        pause();\n\n        System.out.println(\"\\n================================================\");\n        System.out.println(\"              FINAL ACCUSATION\");\n        System.out.println(\"================================================\");\n\n        System.out.println(\"Who orchestrated the murder?\");\n        System.out.println(\"1. Naina\");\n        System.out.println(\"2. Rohan\");\n        System.out.println(\"3. Ishaan\");\n        System.out.println(\"4. Tara\");\n        System.out.println(\"5. Sameera\");\n        System.out.println(\"6. Kunal\");\n\n        choice = readInt();\n\n        if (choice == 6) {\n\n            System.out.println(\"\\n🎯 CASE SOLVED.\");\n            System.out.println();\n            System.out.println(\"KUNAL was behind the murder.\");\n            System.out.println();\n            System.out.println(\"He had access to Adrian's medical history.\");\n            System.out.println(\"He knew exactly how to manipulate the timeline.\");\n            System.out.println(\"And Adrian discovered his secret payments.\");\n            score += 40;\n\n        } else {\n\n            System.out.println(\"\\n❌ WRONG.\");\n            System.out.println(\"The evidence points toward KUNAL.\");\n        }\n\n        caseResult(\"CASE #002\");\n    }\n\n    static void caseThree() {\n\n        System.out.println(\"\\n================================================\");\n        System.out.println(\"             CASE #003\");\n        System.out.println(\"          THE VANISHING WITNESS\");\n        System.out.println(\"================================================\");\n\n        System.out.println(\"\\nAt 2:13 AM, a witness sends one message:\");\n        System.out.println();\n        System.out.println(\"\\\"I know who did it.\\\"\");\n        System.out.println();\n        System.out.println(\"Then the witness disappears.\");\n        System.out.println();\n        System.out.println(\"Police find his phone inside a train station.\");\n        System.out.println(\"The last message was sent from Platform 4.\");\n        System.out.println();\n        System.out.println(\"There are five possible people involved.\");\n\n        pause();\n\n        System.out.println(\"\\nSUSPECTS\");\n        System.out.println(\"--------------------------------\");\n        System.out.println(\"1. Ayaan - Journalist\");\n        System.out.println(\"2. Priya - Lawyer\");\n        System.out.println(\"3. Zaid - Hacker\");\n        System.out.println(\"4. Mira - Politician\");\n        System.out.println(\"5. Neil - Police informant\");\n\n        System.out.println(\"\\nYou inspect the phone.\");\n\n        System.out.println(\"1. Deleted messages\");\n        System.out.println(\"2. Last photograph\");\n        System.out.println(\"3. Location history\");\n        System.out.println(\"4. Alarm\");\n\n        int choice = readInt();\n\n        if (choice == 1) {\n\n            System.out.println(\"\\nYou recover one deleted message:\");\n            System.out.println(\"\\\"Don't trust the person who found me.\\\"\");\n            evidence++;\n            score += 20;\n\n        } else if (choice == 2) {\n\n            System.out.println(\"\\nThe last photograph shows Platform 4.\");\n            System.out.println(\"In the reflection of the train window,\");\n            System.out.println(\"someone else is visible.\");\n            evidence += 2;\n            score += 30;\n\n        } else if (choice == 3) {\n\n            System.out.println(\"\\nThe location history was manually altered.\");\n            System.out.println(\"Someone knew how to erase the trail.\");\n            evidence++;\n            score += 20;\n\n        } else if (choice == 4) {\n\n            System.out.println(\"\\nThe alarm was set for 2:17 AM.\");\n            System.out.println(\"But the witness disappeared at 2:13.\");\n            System.out.println(\"The alarm was probably meant to create\");\n            System.out.println(\"a false timeline.\");\n            evidence++;\n            score += 25;\n        }\n\n        pause();\n\n        System.out.println(\"\\nINTERROGATE A SUSPECT\");\n\n        System.out.println(\"1. Ayaan\");\n        System.out.println(\"2. Priya\");\n        System.out.println(\"3. Zaid\");\n        System.out.println(\"4. Mira\");\n        System.out.println(\"5. Neil\");\n\n        choice = readInt();\n\n        switch (choice) {\n\n            case 1:\n                System.out.println(\"\\nAYAAN:\");\n                System.out.println(\"\\\"I was nowhere near the station.\\\"\");\n                System.out.println(\"You show him the photograph.\");\n                System.out.println();\n                System.out.println(\"He goes silent.\");\n                score += 10;\n                break;\n\n            case 2:\n                System.out.println(\"\\nPRIYA:\");\n                System.out.println(\"\\\"The witness contacted me earlier.\\\"\");\n                System.out.println(\"\\\"He was terrified.\\\"\");\n                System.out.println(\"She never mentioned this before.\");\n                evidence++;\n                score += 15;\n                break;\n\n            case 3:\n                System.out.println(\"\\nZAID:\");\n                System.out.println(\"\\\"I can recover deleted data.\\\"\");\n                System.out.println(\"\\\"But someone deleted the phone remotely.\\\"\");\n                score += 15;\n                evidence++;\n                break;\n\n            case 4:\n                System.out.println(\"\\nMIRA:\");\n                System.out.println(\"\\\"I don't know the witness.\\\"\");\n                System.out.println(\"You check call records.\");\n                System.out.println(\"They spoke twelve times that night.\");\n                System.out.println(\"Mira was lying.\");\n                evidence++;\n                score += 20;\n                break;\n\n            case 5:\n                System.out.println(\"\\nNEIL:\");\n                System.out.println(\"\\\"The witness was alive when I saw him.\\\"\");\n                System.out.println(\"\\\"He was with another man.\\\"\");\n                System.out.println(\"Neil refuses to describe him.\");\n                score += 15;\n                break;\n\n            default:\n                System.out.println(\"Invalid suspect.\");\n        }\n\n        pause();\n\n        System.out.println(\"\\n================================================\");\n        System.out.println(\"                FINAL TWIST\");\n        System.out.println(\"================================================\");\n\n        System.out.println(\"You recover the reflection from the photograph.\");\n        System.out.println();\n        System.out.println(\"The second person wasn't a stranger.\");\n        System.out.println();\n        System.out.println(\"It was NEIL.\");\n        System.out.println();\n        System.out.println(\"But Neil insists he was trying to protect\");\n        System.out.println(\"the witness.\");\n        System.out.println();\n        System.out.println(\"Then you discover the witness's final recording.\");\n        System.out.println();\n        System.out.println(\"\\\"If you're hearing this...\");\n        System.out.println(\"the person who ordered everything\");\n        System.out.println(\"is not the person you think.\\\"\");\n        System.out.println();\n        System.out.println(\"The recording ends.\");\n        System.out.println();\n        System.out.println(\"A second voice can barely be heard.\");\n        System.out.println();\n        System.out.println(\"\\\"Goodbye, Neil.\\\"\");\n\n        evidence += 3;\n        score += 30;\n\n        pause();\n\n        System.out.println(\"\\n================================================\");\n        System.out.println(\"              FINAL DEDUCTION\");\n        System.out.println(\"================================================\");\n\n        System.out.println(\"Who ordered the disappearance?\");\n        System.out.println();\n        System.out.println(\"1. Ayaan\");\n        System.out.println(\"2. Priya\");\n        System.out.println(\"3. Zaid\");\n        System.out.println(\"4. Mira\");\n        System.out.println(\"5. Neil\");\n\n        choice = readInt();\n\n        if (choice == 4) {\n\n            System.out.println(\"\\n🎯 YOU GOT IT.\");\n            System.out.println();\n            System.out.println(\"MIRA orchestrated the disappearance.\");\n            System.out.println();\n            System.out.println(\"Neil was involved, but not as the mastermind.\");\n            System.out.println(\"He was trying to keep the witness alive.\");\n            System.out.println();\n            System.out.println(\"Mira had the motive, access, and connections.\");\n            System.out.println(\"The altered phone history and false timeline\");\n            System.out.println(\"were designed to point investigators away.\");\n            score += 40;\n\n        } else {\n\n            System.out.println(\"\\n❌ WRONG ACCUSATION.\");\n            System.out.println();\n            System.out.println(\"The mastermind was MIRA.\");\n        }\n\n        caseResult(\"CASE #003\");\n    }\n\n    static void caseResult(String caseName) {\n\n        System.out.println(\"\\n================================================\");\n        System.out.println(\"                \" + caseName);\n        System.out.println(\"================================================\");\n\n        System.out.println(\"Detective: \" + detectiveName);\n        System.out.println(\"Evidence discovered: \" + evidence);\n        System.out.println(\"Score: \" + score);\n\n        if (score >= 120) {\n\n            System.out.println();\n            System.out.println(\"🏆 LEGENDARY DETECTIVE\");\n            System.out.println(\"You connected details most investigators missed.\");\n\n        } else if (score >= 80) {\n\n            System.out.println();\n            System.out.println(\"🔍 ELITE INVESTIGATOR\");\n            System.out.println(\"Your instincts are getting dangerous.\");\n\n        } else if (score >= 50) {\n\n            System.out.println();\n            System.out.println(\"🕵️ SOLID DETECTIVE\");\n            System.out.println(\"You found some important connections.\");\n\n        } else {\n\n            System.out.println();\n            System.out.println(\"📁 CASE INCONCLUSIVE\");\n            System.out.println(\"The truth was hiding in the details.\");\n        }\n\n        pause();\n    }\n}" }
+    ],
+    output: `================================================
+              DIGITAL DETECTIVE 🕵️
+================================================
+
+Enter your detective name: Tina
+
+Welcome, Detective Tina.
+Three cases are waiting for you.
+Every suspect has a secret.
+Every clue has a purpose.
+And not every lie means murder.
+
+
+================================================
+                  CASE FILES
+================================================
+1. Case #001 - The Midnight Necklace
+2. Case #002 - The Locked Room
+3. Case #003 - The Vanishing Witness
+4. Exit
+================================================
+Choose a case: 1
+
+
+================================================
+             CASE #001
+          THE MIDNIGHT NECKLACE
+================================================
+
+...investigation begins...
+
+CRIME SCENE
+Where do you investigate?
+> 3
+
+The security system recorded the blackout.
+But something is strange.
+
+The camera in the jewelry hallway
+stopped recording 11 seconds BEFORE
+the power went out.
+
+TIMELINE ANALYSIS
+
+What does that suggest?
+> 2
+
+Correct.
+The blackout may have been a distraction.
+
+INTERROGATIONS
+
+You interrogate:
+> 5
+
+DEV:
+"The blackout wasn't an accident."
+"Someone manually triggered the backup system."
+
+> 6
+
+ANANYA:
+"The necklace wasn't secured properly."
+"Anyone with access could have taken it."
+
+"Did you find the black thread?"
+
+You never told her about it.
+
+> 7
+
+SAMEER:
+"I was taking photographs all night."
+"I probably captured something useful."
+
+One photograph has been deleted.
+
+================================================
+                PLOT TWIST
+================================================
+
+The necklace was NOT stolen during the blackout.
+
+The display case was opened approximately
+18 minutes before the blackout.
+
+The blackout was staged to make the theft
+look like it happened later.
+
+The temporary administrator account
+belonged to DEV.
+
+There may be TWO people involved.
+
+================================================
+             FINAL DEDUCTION
+================================================
+
+Who actually stole the necklace?
+> 6
+
+🎯 CORRECT DEDUCTION.
+
+The thief was ANANYA.
+
+Dev DID trigger the blackout.
+He wasn't the thief.
+
+Ananya had convinced him that the blackout
+was necessary to expose a security weakness.
+
+He unknowingly helped her create the perfect alibi.
+
+================================================
+                CASE #001
+================================================
+Detective: Tina
+Evidence discovered: 7
+Score: 135
+
+🏆 LEGENDARY DETECTIVE
+You connected details most investigators missed.
+
+
+================================================
+             CASE #002
+            THE LOCKED ROOM
+================================================
+
+The investigation begins...
+
+THE STUDY
+> 3
+
+The missing page was torn out recently.
+
+The remaining page ends with:
+"If they discover what I know,
+none of us will survive."
+
+INTERROGATION
+
+> 4
+
+TARA:
+"The missing page is worth millions."
+"But I never entered his study."
+
+You later discover her fingerprints on the desk.
+
+> 6
+
+KUNAL:
+"Adrian was sick, but not dying."
+"Someone wanted it to look like a natural death."
+
+================================================
+                 THE TWIST
+================================================
+
+The autopsy changes everything.
+
+Adrian did not die at 9:17.
+
+He died at approximately 9:31.
+
+The missing manuscript page contains
+a list of names.
+
+The final name on the list is...
+
+KUNAL.
+
+================================================
+              FINAL ACCUSATION
+================================================
+
+Who orchestrated the murder?
+> 6
+
+🎯 CASE SOLVED.
+
+KUNAL was behind the murder.
+
+He had access to Adrian's medical history.
+He knew exactly how to manipulate the timeline.
+And Adrian discovered his secret payments.
+
+================================================
+                CASE #002
+================================================
+Detective: Tina
+Evidence discovered: 6
+Score: 100
+
+🔍 ELITE INVESTIGATOR
+Your instincts are getting dangerous.
+
+
+================================================
+             CASE #003
+          THE VANISHING WITNESS
+================================================
+
+The investigation begins...
+
+You inspect the phone.
+
+> 2
+
+The last photograph shows Platform 4.
+
+In the reflection of the train window,
+someone else is visible.
+
+INTERROGATE A SUSPECT
+
+> 4
+
+MIRA:
+"I don't know the witness."
+
+You check call records.
+
+They spoke twelve times that night.
+
+Mira was lying.
+
+================================================
+                FINAL TWIST
+================================================
+
+The second person wasn't a stranger.
+
+It was NEIL.
+
+But Neil insists he was trying to protect
+the witness.
+
+The witness's final recording says:
+
+"If you're hearing this...
+the person who ordered everything
+is not the person you think."
+
+A second voice can barely be heard.
+
+"Goodbye, Neil."
+
+================================================
+              FINAL DEDUCTION
+================================================
+
+Who ordered the disappearance?
+> 4
+
+🎯 YOU GOT IT.
+
+MIRA orchestrated the disappearance.
+
+Neil was involved, but not as the mastermind.
+He was trying to keep the witness alive.
+
+Mira had the motive, access, and connections.
+
+================================================
+                CASE #003
+================================================
+Detective: Tina
+Evidence discovered: 6
+Score: 90
+
+🔍 ELITE INVESTIGATOR
+You found some important connections.
+
+
+================================================
+                  CASE FILES
+================================================
+1. Case #001 - The Midnight Necklace
+2. Case #002 - The Locked Room
+3. Case #003 - The Vanishing Witness
+4. Exit
+================================================
+Choose a case: 4
+
+The case files are closed.
+Until the next mystery, Detective.`
+  }
+};
+
+function escapeHtml(str) {
+  return str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+function javaEscapeHtml(str){
+  return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+function renderJavaDay(day, wide){
+  const files = day.files && day.files.length ? `
+    <div class="java-mm-files">
+      ${day.files.map((f,i)=>`<button class="java-mm-file" type="button" onclick="openJavaDemo('${day.demoKey}',${i})">${javaEscapeHtml(f)}</button>`).join('')}
+    </div>` : '';
+  const codeBtn = day.demoKey ? `<button class="java-mm-code-btn" type="button" onclick="openJavaDemo('${day.demoKey}')">VIEW CODE + OUTPUT</button>` : '';
+  return `<article class="java-mm-day${wide?' wide':''}">
+    <div class="java-mm-day-top">
+      <div class="java-mm-day-icon">${javaEscapeHtml(day.label.replace('Day ','D'))}</div>
+      <div><span class="java-mm-label">${day.label}</span><div class="java-mm-day-title">${day.title}</div></div>
+    </div>
+    <ul>${day.points.map(p=>`<li>${p}</li>`).join('')}</ul>
+    ${files}${codeBtn}
+  </article>`;
+}
+
+function renderJavaModule(){
+  const m=javaModuleData;
+  const days=m.days.map(d=>renderJavaDay(d,false)).join('')+(m.finalDay?renderJavaDay(m.finalDay,true):'');
+  const projects=m.projects.map(p=>`<article class="java-mm-project">
+    <span class="java-mm-project-tag">${p.tag}</span>
+    <div class="java-mm-project-title">${p.title}</div>
+    <p class="java-mm-project-desc">${p.desc}</p>
+    <div class="java-mm-tags">${p.tags.map(t=>`<span class="java-mm-tag">${t}</span>`).join('')}</div>
+    ${p.demoKey?`<button class="java-mm-code-btn" type="button" onclick="openJavaDemo('${p.demoKey}')">VIEW CODE + OUTPUT</button>`:''}
+  </article>`).join('');
+  const tech=m.tech.map(t=>`<span class="java-mm-tech-badge">${t[1]}</span>`).join('');
+  document.getElementById('java-module-content').innerHTML=`
+    <div class="java-mm-hero">
+      <button class="java-mm-close" type="button" onclick="closeJavaModule()" aria-label="Close">×</button>
+      <div class="java-mm-kicker">${m.number}</div>
+      <h2 class="java-mm-title" id="java-module-title">${m.title}</h2>
+      <p class="java-mm-sub">${m.sub}</p>
+    </div>
+    <div class="java-mm-scroll">
+      <div class="java-mm-body">
+        <section class="java-mm-section">
+          <div class="java-mm-section-head">Day by Day</div>
+          <div class="java-mm-day-grid">${days}</div>
+        </section>
+        <section class="java-mm-section">
+          <div class="java-mm-section-head">Projects Built</div>
+          ${projects}
+        </section>
+        <section class="java-mm-section">
+          <div class="java-mm-section-head">Technologies Used</div>
+          <div class="java-mm-tech">${tech}</div>
+        </section>
+        <section class="java-mm-section">
+          <div class="java-mm-section-head">My Reflection</div>
+          <div class="java-mm-reflection"><p>${m.reflection}</p></div>
+        </section>
+      </div>
+    </div>`;
+}
+
+function openJavaModule(){
+  renderJavaModule();
+  const o=document.getElementById('java-module-overlay');
+  o.classList.add('open');
+  o.setAttribute('aria-hidden','false');
+  document.body.style.overflow='hidden';
+  requestAnimationFrame(()=>o.classList.add('show'));
+}
+function closeJavaModule(){
+  const o=document.getElementById('java-module-overlay');
+  o.classList.remove('show');
+  o.setAttribute('aria-hidden','true');
+  document.body.style.overflow='';
+  setTimeout(()=>o.classList.remove('open'),220);
+}
+document.getElementById('java-module-card').addEventListener('keydown',e=>{
+  if(e.key==='Enter'||e.key===' '){e.preventDefault();openJavaModule();}
+});
+
+function openJavaDemo(key,fileIndex){
+  const d=demoData[key];
+  if(!d)return;
+  let o=document.getElementById('java-demo-overlay');
+  if(!o){
+    o=document.createElement('div');
+    o.id='java-demo-overlay';
+    o.addEventListener('click',e=>{if(e.target===o)closeJavaDemo()});
+    document.body.appendChild(o);
+  }
+  const blocks=d.files.map((f,i)=>`<div class="java-demo-block" id="java-demo-file-${i}">
+    <div class="java-demo-label">${javaEscapeHtml(f.label)}</div>
+    <pre class="java-demo-pre">${javaEscapeHtml(f.code)}</pre>
+  </div>`).join('');
+  o.innerHTML=`<div class="java-demo-box">
+    <div class="java-demo-head">
+      <div class="java-demo-title">${javaEscapeHtml(d.title||'Java Code')}</div>
+      <div class="java-demo-tabs">
+        <button class="java-demo-tab active" type="button" data-view="code" onclick="switchJavaDemo('code')">CODE</button>
+        <button class="java-demo-tab" type="button" data-view="output" onclick="switchJavaDemo('output')">OUTPUT</button>
+      </div>
+      <button class="java-demo-close" type="button" onclick="closeJavaDemo()" aria-label="Close">×</button>
+    </div>
+    <div class="java-demo-pane active" data-pane="code">${blocks}</div>
+    <div class="java-demo-pane" data-pane="output"><div class="java-demo-block">
+      <div class="java-demo-label">Console Output</div>
+      <pre class="java-demo-pre">${javaEscapeHtml(d.output)}</pre>
+    </div></div>
+  </div>`;
+  o.classList.add('open');
+  requestAnimationFrame(()=>o.classList.add('show'));
+  if(typeof fileIndex==='number'){
+    setTimeout(()=>{
+      const el=document.getElementById('java-demo-file-'+fileIndex);
+      if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+    },250);
+  }
+}
+function switchJavaDemo(view){
+  document.querySelectorAll('.java-demo-tab').forEach(b=>b.classList.toggle('active',b.dataset.view===view));
+  document.querySelectorAll('#java-demo-overlay .java-demo-pane').forEach(p=>p.classList.toggle('active',p.dataset.pane===view));
+}
+function closeJavaDemo(){
+  const o=document.getElementById('java-demo-overlay');
+  if(!o)return;
+  o.classList.remove('show');
+  setTimeout(()=>o.classList.remove('open'),180);
+}
+
+// Portfolio loading screen — independent of the Java Programming module.
+(function(){
+  const loader = document.getElementById('portfolio-loader');
+  if(!loader) return;
+  const bar = loader.querySelector('.portfolio-loader-bar');
+  const percent = loader.querySelector('.portfolio-loader-percent');
+  const duration = 1700;
+  const start = performance.now();
+  function tick(now){
+    const progress = Math.min((now - start) / duration, 1);
+    // Ease the bar smoothly while still reaching 100%.
+    const eased = 1 - Math.pow(1 - progress, 3);
+    bar.style.transform = 'scaleX(' + eased + ')';
+    if(percent) percent.textContent = Math.round(progress * 100) + '%';
+    if(progress < 1){
+      requestAnimationFrame(tick);
+    } else {
+      setTimeout(()=>{
+        loader.classList.add('is-hidden');
+        setTimeout(()=>loader.remove(), 500);
+      }, 180);
+    }
+  }
+  requestAnimationFrame(tick);
+})();
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){
+    const d=document.getElementById('java-demo-overlay');
+    if(d && d.classList.contains('open')) closeJavaDemo();
+    else if(document.getElementById('java-module-overlay').classList.contains('open')) closeJavaModule();
+  }
+});
+
+</script>
+</body>
+</html>
